@@ -2,6 +2,8 @@
 
 A two-column desktop widget for Windows 11 that keeps my calendar, task list and notes on my desktop, blended into my wallpaper. Built in Python using only the standard library (`tkinter`), with no extra installs.
 
+![Screenshot of the desktop widget](screenshot.png)
+
 ## Why I built it
 I wanted my schedule and to-dos visible at a glance without opening an app, and nothing I found looked the way I wanted. So I built my own and refined it over many versions until it fit my desktop.
 
